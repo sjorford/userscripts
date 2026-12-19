@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name           Cheshire East map viewer
 // @namespace      sjorford@gmail.com
-// @version        2026.12.05.0
+// @version        2026.12.19.0
 // @author         Stuart Orford
 // @match          https://maps.cheshireeast.gov.uk/ce/webmapping
+// @match          https://maps.cheshirewestandchester.gov.uk/cwac/webmapping
 // @grant          none
 // ==/UserScript==
 
